@@ -1,25 +1,28 @@
-@import url('https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap");
 
-*{
+* {
     margin: 0;
     padding: 0;
 }
 
 html {
-
     scroll-behavior: smooth;
 }
 
-:root{
-    --color1: #469B9B;
-    --color2: #F06B1D;
-    --color3: #00EFEE;
-    --color4: #B06A41;
+:root {
+    --color1: #469b9b;
+    --color2: #f06b1d;
+    --color3: #00efee;
+    --color4: #b06a41;
     --color5: #705546;
 }
 
-h1, h2, p, a, button {
-    font-family: 'Tilt Neon', sans-serif;
+h1,
+h2,
+p,
+a,
+button {
+    font-family: "Tilt Neon", sans-serif;
 }
 
 body {
@@ -35,7 +38,7 @@ header {
     border-bottom: 2px solid var(--color3);
 }
 
-section{
+section {
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -44,11 +47,11 @@ section{
     background-color: var(--color4);
 }
 
-.otherbackground{
+.otherbackground {
     background-color: var(--color5);
 }
 
-section p{
+section p {
     width: 50%;
     text-align: justify;
     border-bottom: 3px solid var(--color2);
@@ -56,7 +59,8 @@ section p{
     padding: 10px 0;
 }
 
-h1, h2{
+h1,
+h2 {
     color: white;
 }
 
@@ -75,11 +79,11 @@ nav li {
     transition: background-color 0.3s;
 }
 
-nav li:hover{
+nav li:hover {
     background-color: var(--color3);
 
-    a{
-        color: var(--color1)
+    a {
+        color: var(--color1);
     }
 }
 
@@ -104,15 +108,15 @@ button:hover {
     padding: 10px 40px;
 }
 
-.indice{
-  border: 3px solid var(--color2);
-  background-color: var(--color4);
-  color: white;
-  border-radius: 5px;
-  text-align: center;
+.indice {
+    border: 3px solid var(--color2);
+    background-color: paleturquoise;
+    color: grey;
+    border-radius: 5px;
+    text-align: center;
 }
 
-footer{
+footer {
     padding: 20px;
     background-color: var(--color1);
     border-top: 2px solid var(--color3);

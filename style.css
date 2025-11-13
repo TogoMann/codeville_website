@@ -110,7 +110,7 @@ button:hover {
 
 .indice {
     border: 3px solid var(--color2);
-    background-color: var(--color4);
+    background-color: paleturquoise;
     color: grey;
     border-radius: 5px;
     text-align: center;
